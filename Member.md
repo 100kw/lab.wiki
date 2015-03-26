@@ -1,3 +1,5 @@
+|[Home](https://github.com/100kw/lab/wiki/Home/)|[Philosophy](https://github.com/100kw/lab/wiki/Home/)|[Member](https://github.com/100kw/lab/wiki/Member/)|[Portfolio](https://github.com/100kw/lab/wiki/Home/Portfolio/)|[Knowledge Base](https://github.com/100kw/lab/wiki/KnowledgeBase/)|[Contact](https://github.com/100kw/lab/wiki/Contact/)|[Eat](https://github.com/100kw/lab/wiki/Eat/)|
+|---|---|---|---|---|---|---|---|---|
 #研究室メンバー
 
 ##室長 *渡邊恵太*
