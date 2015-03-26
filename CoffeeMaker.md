@@ -1,3 +1,3 @@
-|[Home](https://github.com/100kw/lab/wiki/Home/)|[Philosophy](https://github.com/100kw/lab/wiki/Home/)|[Member](https://github.com/100kw/lab/wiki/Member/)|[Portfolio](https://github.com/100kw/lab/wiki/Portfolio/)|[Knowledge Base](https://github.com/100kw/lab/wiki/KnowledgeBase/)|[Contact](https://github.com/100kw/lab/wiki/Contact/)|[Eat](https://github.com/100kw/lab/wiki/Eat/)|
+|[Home](https://github.com/100kw/lab/wiki/Home/)|[Philosophy](https://github.com/100kw/lab/wiki/Philosophy)|[Member](https://github.com/100kw/lab/wiki/Member/)|[Portfolio](https://github.com/100kw/lab/wiki/Portfolio/)|[Knowledge Base](https://github.com/100kw/lab/wiki/KnowledgeBase/)|[Contact](https://github.com/100kw/lab/wiki/Contact/)|[Eat](https://github.com/100kw/lab/wiki/Eat/)|
 |---|---|---|---|---|---|---|---|---|
 #コーヒーメイカー使い方
