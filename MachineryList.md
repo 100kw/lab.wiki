@@ -1,6 +1,6 @@
-# 機材howto
+# 渡邊研 機材リスト
 
-## 各機材の使用法集
+## 機材
 
 - [レーザーカッター](https://github.com/100kw/lab/wiki/LaserCutter)
 - [3Dプリンタ](https://github.com/100kw/lab/wiki/)
