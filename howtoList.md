@@ -2,6 +2,6 @@
 
 ## 各機材の使用法集
 
-- [レーザーカッター](https://github.com/100kw/lab/wiki/)
+- [レーザーカッター](https://github.com/100kw/lab/wiki/LaserCutter)
 - [3Dプリンタ](https://github.com/100kw/lab/wiki/)
 - [コーヒーメイカー](https://github.com/100kw/lab/wiki/)
