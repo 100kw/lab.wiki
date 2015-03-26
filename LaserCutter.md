@@ -1,6 +1,6 @@
 #レーザーカッター使用法
 
-###概要
+###*概要*
 ####使用機材
 [HAJIME（Oh-Laser社）](http://www.oh-laser.com/product/)
 - 排気環境は一部カスタムしています
@@ -8,7 +8,7 @@
 ####使用ソフト
 [HARUKA（Oh-Laser社）](http://www.oh-laser.com/product/soft/)
 
-###使い方
+###*使い方*
 ####準備
 1. 研究室の窓を開ける
 2. ダクトを外に投げ出す
