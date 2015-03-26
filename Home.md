@@ -1,4 +1,5 @@
 |[Home](https://github.com/100kw/lab/wiki/Home/)|[Philosophy](https://github.com/100kw/lab/wiki/Home/)|[Member](https://github.com/100kw/lab/wiki/Member/)|[Portfolio](https://github.com/100kw/lab/wiki/Home/Portfolio/)|[Knowledge Base](https://github.com/100kw/lab/wiki/KnowledgeBase/)|[Contact](https://github.com/100kw/lab/wiki/Contact/)|
+|---|---|---|---|---|---|---|---|
 # 研究室について書く
 研究室の業務をGitHubでまとめるようにしていきたい。
 
