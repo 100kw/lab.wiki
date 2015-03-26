@@ -1,8 +1,11 @@
 #レーザーカッター使用法
 
-###機材概要
+###概要
+####使用機材
 Oh-Laser [HAJIME](http://www.oh-laser.com/product/)
 - 排気環境は一部カスタムしています
+####使用ソフト
+[HARUKA](http://www.oh-laser.com/product/soft/)
 
 ###使い方
 ####準備
@@ -30,6 +33,7 @@ Oh-Laser [HAJIME](http://www.oh-laser.com/product/)
 
 ####注意
 - 蓋が開いていると出力できないので閉まっていることを確認しましょう
+- 出漁中に電源ボタンを押したり蓋を開けると出力が止まります
 
 ####図面の作成
 1. Illustratorなどで作成する
