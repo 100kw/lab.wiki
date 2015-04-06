@@ -1,1 +1,1 @@
-# Deprecated
+# [Deprecated!!!](https://github.com/keitalab/lab/wiki)
